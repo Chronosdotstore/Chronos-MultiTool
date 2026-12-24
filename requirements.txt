@@ -1,0 +1,11 @@
+pyinstaller
+pywin32
+pycryptodome
+pillow
+requests
+psutil
+colorama
+pynput
+qrcode
+discord.py
+httpx
